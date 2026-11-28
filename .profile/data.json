@@ -1,0 +1,416 @@
+{
+ "key": "82a36601",
+ "stars": 66,
+ "contributions": 99,
+ "repos": 24,
+ "followers": 5,
+ "languages": [
+  [
+   "Visual Basic .NET",
+   182587
+  ],
+  [
+   "HTML",
+   34636
+  ],
+  [
+   "AutoIt",
+   503
+  ],
+  [
+   "CSS",
+   346
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 28,
+    "today": true
+   }
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "NoToDo",
+   "url": "https://github.com/amymor/NoToDo",
+   "text": "Simple, tiny (~45 KB), portable, offline note-taking and to-do list app.",
+   "fork": false,
+   "stars": 6,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "upscayl-ncnn-GUI",
+   "url": "https://github.com/amymor/upscayl-ncnn-GUI",
+   "text": "Lightweight & Portable Upscayl GUI",
+   "fork": true,
+   "stars": 18,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "AIO-per-game-tweaks",
+   "url": "https://github.com/amymor/AIO-per-game-tweaks",
+   "text": "A simple tool to apply generic tweaks to your desired games.",
+   "fork": false,
+   "stars": 9,
+   "language": "VBScript",
+   "topics": []
+  },
+  {
+   "name": "1Click-StartMenu",
+   "url": "https://github.com/amymor/1Click-StartMenu",
+   "text": "A context menu script to toggle Enable/Disable Windows 10 and 11 Start Menu",
+   "fork": false,
+   "stars": 26,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "1Click-Update",
+   "url": "https://github.com/amymor/1Click-Update",
+   "text": "A context menu script to toggle Enable/Disable windows update",
+   "fork": false,
+   "stars": 2,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "Forget-log",
+   "url": "https://github.com/amymor/Forget-log",
+   "text": "A batch script to disable almost all loggers",
+   "fork": false,
+   "stars": 11,
+   "language": "Batchfile",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "1Click-StartMenu",
+   "url": "https://github.com/amymor/1Click-StartMenu",
+   "text": "A context menu script to toggle Enable/Disable Windows 10 and 11 Start Menu",
+   "fork": false,
+   "stars": 26,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "upscayl-ncnn-GUI",
+   "url": "https://github.com/amymor/upscayl-ncnn-GUI",
+   "text": "Lightweight & Portable Upscayl GUI",
+   "fork": true,
+   "stars": 18,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "Forget-log",
+   "url": "https://github.com/amymor/Forget-log",
+   "text": "A batch script to disable almost all loggers",
+   "fork": false,
+   "stars": 11,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "AIO-per-game-tweaks",
+   "url": "https://github.com/amymor/AIO-per-game-tweaks",
+   "text": "A simple tool to apply generic tweaks to your desired games.",
+   "fork": false,
+   "stars": 9,
+   "language": "VBScript",
+   "topics": []
+  },
+  {
+   "name": "JPEG-Background-Setter-JBS",
+   "url": "https://github.com/amymor/JPEG-Background-Setter-JBS",
+   "text": "Portable and tiny app (~150KB) to set your actual JPEG image as background without forced quality reduction and double conversion. based on my comment here:",
+   "fork": false,
+   "stars": 7,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "NoToDo",
+   "url": "https://github.com/amymor/NoToDo",
+   "text": "Simple, tiny (~45 KB), portable, offline note-taking and to-do list app.",
+   "fork": false,
+   "stars": 6,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "MSI-Afterburner-Skins",
+   "url": "https://github.com/amymor/MSI-Afterburner-Skins",
+   "text": "Some cool skins for MSI Afterburner",
+   "fork": false,
+   "stars": 3,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Nvidia-control-panel",
+   "url": "https://github.com/amymor/Nvidia-control-panel",
+   "text": "Extracted Nvidia control panel (NVCP) for Nvidia drivers",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "1Click-Update",
+   "url": "https://github.com/amymor/1Click-Update",
+   "text": "A context menu script to toggle Enable/Disable windows update",
+   "fork": false,
+   "stars": 2,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "amymor",
+   "url": "https://github.com/amymor/amymor",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "Disable-Nvidia-Telemetry-Logging",
+   "url": "https://github.com/amymor/Disable-Nvidia-Telemetry-Logging",
+   "text": "All-in-one batch script to disable Nvidia driver telemetry and logging",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "Disable-EdgeUpdate-WebView2-Auto-Update",
+   "url": "https://github.com/amymor/Disable-EdgeUpdate-WebView2-Auto-Update",
+   "text": "Batch script to disable automatic Edge WebView2 updates while allowing manual updates",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "1Click-Nvidia",
+   "url": "https://github.com/amymor/1Click-Nvidia",
+   "text": "Desktop context-menu script to toggle Enable/Disable Nvidia Control Panel services",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "NoToDo-test-for-Wine",
+   "url": "https://github.com/amymor/NoToDo-test-for-Wine",
+   "text": "NoToDo without relying on Windows icons",
+   "fork": false,
+   "stars": 0,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "AutoWall",
+   "url": "https://github.com/amymor/AutoWall",
+   "text": "🌌 Live wallpapers on Windows 7/8/10/11 using open-source wallpaper engine",
+   "fork": true,
+   "stars": 0,
+   "language": "AutoIt",
+   "topics": []
+  },
+  {
+   "name": "VBsuspend",
+   "url": "https://github.com/amymor/VBsuspend",
+   "text": "Tiny Command-line tool (size=7KB) to Suspend/Resume an app for reducing system usage",
+   "fork": false,
+   "stars": 0,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "amymor.github.io",
+   "url": "https://github.com/amymor/amymor.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Lifesaver-Right-click-Context-menu",
+   "url": "https://github.com/amymor/Lifesaver-Right-click-Context-menu",
+   "text": "A collection of lifesaver Right-click context menu entries",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "DiCalc-Dimension-Calculator",
+   "url": "https://github.com/amymor/DiCalc-Dimension-Calculator",
+   "text": "A portable app to calculate the correct width or height based on aspect ratio",
+   "fork": false,
+   "stars": 0,
+   "language": "Visual Basic .NET",
+   "topics": []
+  },
+  {
+   "name": "1Click-Xbox",
+   "url": "https://github.com/amymor/1Click-Xbox",
+   "text": "A context menu script to toggle Enable/Disable Xbox related services and tracing",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Forget-task",
+   "url": "https://github.com/amymor/Forget-task",
+   "text": "A batch script to disable unnecessary taks through Task Scheduler",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "1Click-Game-launcher",
+   "url": "https://github.com/amymor/1Click-Game-launcher",
+   "text": "An easy to use launcher and generic tweaker to run games with better performance and priority",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Disable-SmartScreen-and-blocking-downloaded-files",
+   "url": "https://github.com/amymor/Disable-SmartScreen-and-blocking-downloaded-files",
+   "text": "Batch script for disabling SmartScreen and blocking downloaded files in Explorer (Open File security warning)",
+   "fork": false,
+   "stars": 0,
+   "language": "Batchfile",
+   "topics": []
+  },
+  {
+   "name": "Windows-Photo-Viewer",
+   "url": "https://github.com/amymor/Windows-Photo-Viewer",
+   "text": "Backup of Windows Photo Viewer files (latest update = 20h1.763)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
